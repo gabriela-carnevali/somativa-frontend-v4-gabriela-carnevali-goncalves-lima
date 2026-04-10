@@ -1,12 +1,19 @@
 💻 CinePipoca
-Breve descrição do que o seu projeto faz. (Ex: Este é um projeto desenvolvido para a avaliação de Front-End, focado em criar interatividade para uma loja/app de [Tema]).
+Este é um projeto desenvolvido para a avaliação de Front-End, focado em criar interatividade para um site da loja CinePipoca, com o objetivo de garantir que a pré-estreia do maior filme do ano seja elaborada de maneira aos botões e formulários excutarem ações.
 
 🛠️ Tecnologias Utilizadas
 HTML5 (Semântica e Acessibilidade)
 CSS3 (Estilização e Feedback Visual)
 JavaScript (Manipulação de DOM e Eventos)
+
 📁 Estrutura do Projeto
-O projeto foi organizado seguindo boas práticas de mercado: / ├── index.html └── src/ ├── styles/ (Estilos da página) ├── scripts/ (Lógica de interação) └── images/ (Ativos visuais)
+O projeto foi organizado seguindo boas práticas de mercado: 
+/ 
+├── index.html 
+└── src/ 
+    ├── styles/ (Estilos da página) 
+    ├── scripts/ (Lógica de interação) 
+    └── images/ (Ativos visuais)
 
 🚀 Funcionalidades Implementadas
 Interatividade Visual: Elementos que reagem ao passar do mouse (Hover e manipulação de Classes).

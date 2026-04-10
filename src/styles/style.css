@@ -106,27 +106,29 @@ input {
 /* Missão 2: Estilo para quando o mouse entra no banner VIP (.modo-vip) */
 /* Dica: Altere a cor de fundo para #2c3e50 e a cor do texto para dourado (#f1c40f). A transformação de escala já está pronta! */
 
-/*
+
 .modo-vip {
-    
-    
+    background-color: #2c3e50 ;
     transform: scale(1.04);
 }
 .modo-vip h2 {
     color: #f1c40f;
     border-color: #f1c40f;
 }
-*/
+
+.modo-vip p {
+    color: white;
+}
+
 
 /* Missão 4: Estilo do card de crítica de filme (.card-critica) */
 /* Dica: Adicione uma borda de 2px solid #e74c3c, um preenchimento interno (espaçamento) de 15px, pontas arredondadas de 8px e cor de fundo branca (#ffffff) */
 
-/*
+
 .card-critica {
     margin-bottom: 10px;
-    
-    
-    
-    
+    border: 2px solid #e74c3c;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    background-color: white;
 }
-*/
