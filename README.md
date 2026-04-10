@@ -16,9 +16,9 @@ O projeto foi organizado seguindo boas práticas de mercado:
     └── images/ (Ativos visuais)
 
 🚀 Funcionalidades Implementadas
-Interatividade Visual: Elementos que reagem ao passar do mouse (Hover e manipulação de Classes).
-Saudação Dinâmica: Mensagem de boas-vindas que muda conforme o horário local do usuário.
-Cálculo em Tempo Real: Formulário que processa e exibe resultados assim que o usuário digita.
-Injeção de Conteúdo: Adição de novos itens na tela utilizando manipulação de DOM.
+Interatividade Visual: Elementos que reagem ao passar do mouse (Hover e manipulação de Classes). Utilizado no mouseover e mouseout para que, ao passar o cursor do mouse, a tela VIP reagisse.
+Saudação Dinâmica: Mensagem de boas-vindas que muda conforme o horário local do usuário. Utilizado com estruturçação de if para saudar o usuário e definir se é manhâ, tarde ou noite.
+Cálculo em Tempo Real: Formulário que processa e exibe resultados assim que o usuário digita. Utilizado para definir automaticamente o aumento de preço em relação a quantidade de ingressos.
+Injeção de Conteúdo: Adição de novos itens na tela utilizando manipulação de DOM. Inserção de classes e informações na tabela de críticas por meio de innerHTML 
 👨‍💻 Autor
-[Seu Nome Completo] [Seu LinkedIn ou GitHub]
+[Gabriela Carnevali Gonçalves Lima] [gabriela-carnevali]
